@@ -1,0 +1,12 @@
+{
+  "name": "swiftserve-pos-server",
+  "version": "1.0.0",
+  "description": "SwiftServe POS \u2014 local server version: one computer in the restaurant serves the app to every phone and tablet on the same Wi-Fi, sharing orders, bills, menu, stock and users live.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
